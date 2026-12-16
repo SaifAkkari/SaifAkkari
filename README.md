@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Saif 👋
 
-<!--
-**SaifAkkari/SaifAkkari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year mechanical engineering student at ENSIT (CAD/CAM) in Tunisia. I like understanding complex systems, finding what's wrong, and building the tools to fix and monitor them, from idea to design to manufacturing.
 
-Here are some ideas to get you started:
+**What I build here:** engineering software that connects mechanics with code and AI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔧 **BeamLab**: Python desktop app for beam & stress analysis *(in progress)*
+- 📐 **CATIA V5 VBA shaft-sizing tool**: automates mechanical shaft design
+- 🧠 **Engineering Intelligence Environment**: traceable graph linking ideas, requirements, decisions and parts *(long-term project)*
+
+**Tools:** SolidWorks · CATIA V5 · Abaqus · SolidCAM · GPP post-processors · Python · VBA · Git · Blender
+
+📫 [LinkedIn](https://www.linkedin.com/in/saif-akkari) · Looking for a PFE internship (2027)
