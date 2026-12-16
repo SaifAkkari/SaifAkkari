@@ -4,7 +4,7 @@ Final-year mechanical engineering student at ENSIT (CAD/CAM) in Tunisia. I like 
 
 **What I build here:** engineering software that connects mechanics with code and AI.
 
-- 🔧 **BeamLab**: Python desktop app for beam & stress analysis *(in progress)*
+- 🔧 **[BeamLab](https://github.com/SaifAkkari/BeamLab)** *(v1.0)*: Windows desktop app that solves a beam problem with RDM and MMC, with diagrams, stress fields, Mohr's circles and step-by-step theory
 - 📐 **CATIA V5 VBA shaft-sizing tool**: automates mechanical shaft design
 - 🧠 **Engineering Intelligence Environment**: traceable graph linking ideas, requirements, decisions and parts *(long-term project)*
 
